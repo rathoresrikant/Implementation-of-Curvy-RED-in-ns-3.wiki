@@ -8,7 +8,7 @@
 
 ## Week 2 (September 24 - 30, 2017)
 * Installed the offline network simulator NetAnim for ns-3.
-* Learned the basics of Git and GitHub.
+* Learnt the basics of Git and GitHub.
 * Brushed up the knowledge of other RED queuing disciplines.
 * Started reading the paper on DualQ-Coupled AQM.
 
