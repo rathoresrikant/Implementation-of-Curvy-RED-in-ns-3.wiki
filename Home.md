@@ -5,4 +5,11 @@
 * Created a GitHub repository for this project.
 * Pushed ns-3.26 source files on the repository and did an initial commit.
 * Added the course instructor as a collaborator.
+
+## Week 2 (September 24 - 30, 2017)
+* Installed the offline network simulator NetAnim for ns-3.
+* Learned the basics of Git and GitHub.
+* Brushed up the knowledge of other RED queuing disciplines.
+* Started reading the paper on DualQ-Coupled AQM.
+
     
