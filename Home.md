@@ -12,4 +12,7 @@
 * Brushed up the knowledge of other RED queuing disciplines.
 * Started reading the paper on DualQ-Coupled AQM.
 
+## Week 3 (October 1 - 7, 2017)
+* Consulted the course instructor about the project.
+* Got an insight into Curvy RED algorithm.
     
