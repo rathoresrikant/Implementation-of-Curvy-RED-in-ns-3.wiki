@@ -10,9 +10,13 @@
 * Installed the offline network simulator NetAnim for ns-3.
 * Learnt the basics of Git and GitHub.
 * Brushed up the knowledge of other RED queuing disciplines.
-* Started reading the paper on DualQ-Coupled AQM.
+* Started reading the paper on DualQ Coupled AQM.
 
 ## Week 3 (October 1 - 7, 2017)
 * Consulted the course instructor about the project.
 * Got an insight into Curvy RED algorithm.
+
+## Week 4 (October 8 - 14, 2017)
+* Started reading the red-queue-disc.cc code.
+* Tried running the codes in tutorial e.g. first.cc, second.cc etc
     
