@@ -20,6 +20,6 @@
 * Started reading the red-queue-disc.cc code.
 * Tried running the codes in tutorial e.g. first.cc, second.cc etc
     
-## Week 5 (Oct 15 - 21, 2017)
+## Week 5 (October 15 - 21, 2017)
 * Created red-vs-curvy example file.
 * Modified red-queue-disc(.cc/.h) files.
