@@ -23,3 +23,11 @@
 ## Week 5 (October 15 - 21, 2017)
 * Created red-vs-curvy example file.
 * Modified red-queue-disc(.cc/.h) files.
+
+## Week 6 (October 22 - 28, 2017)
+* Discussed the issues of implementation with TA's.
+* Added the logic to classify L4S and classical packets.
+
+## Week 7 (October 29 - 4, 2017)
+* Added dual-q-coupled-curvy-red-queue-disc.h file.
+* Added and modified dual-q-coupled-curvy-red-queue-disc.cc file.
