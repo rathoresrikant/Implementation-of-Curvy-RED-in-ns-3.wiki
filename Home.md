@@ -25,9 +25,15 @@
 * Modified red-queue-disc(.cc/.h) files.
 
 ## Week 6 (October 22 - 28, 2017)
-* Discussed the issues of implementation with TA's.
+* Discussed the issues of implementation with TAs.
 * Added the logic to classify L4S and classical packets.
 
 ## Week 7 (October 29 - 4, 2017)
 * Added dual-q-coupled-curvy-red-queue-disc.h file.
 * Added and modified dual-q-coupled-curvy-red-queue-disc.cc file.
+
+## Week 8 (October 5 - 11, 2017)
+* Completed writing the code for dual-q-coupled-curvy-red.
+* Added the ns-3-tcp-prague source files into the GitHub repository.
+* Created an example file and executed it.
+* Added the documentation for dual-q-coupled-curvy-red in src/traffic-control/doc. 
