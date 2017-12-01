@@ -41,9 +41,9 @@
 ## Week 9 (October 12 - 18, 2017)
 * Resolved issues raised by the TA.
 
-List of files added:
-* src/traffic-control/model/dual-q-coupled-curvy-red-queue-disc.cc
-* src/traffic-control/model/dual-q-coupled-curvy-red-queue-disc.h
-* src/traffic-control/doc/dual-q-coupled-curvy-red.rst
-* src/traffic-control/test/dual-q-coupled-curvy-red-queue-disc-test-suite.cc
-* examples/traffic-control/dual-q-coupled-curvy-red-example.cc
+#### List of files added:
+* `src/traffic-control/model/dual-q-coupled-curvy-red-queue-disc.cc`
+* `src/traffic-control/model/dual-q-coupled-curvy-red-queue-disc.h`
+* `src/traffic-control/doc/dual-q-coupled-curvy-red.rst`
+* `src/traffic-control/test/dual-q-coupled-curvy-red-queue-disc-test-suite.cc`
+* `examples/traffic-control/dual-q-coupled-curvy-red-example.cc`
