@@ -38,7 +38,7 @@
 * Created an example file and executed it.
 * Added the documentation for dual-q-coupled-curvy-red in src/traffic-control/doc. 
 
-##Week 9 (October 12 - 18, 2017)
+## Week 9 (October 12 - 18, 2017)
 * Resolved issues raised by the TA.
 
 List of files added:
