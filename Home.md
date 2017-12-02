@@ -42,6 +42,10 @@
 * Resolved issues raised by the TA.
 
 #### List of files added:
+* `src/traffic-control/wscript`
+* `examples/traffic-control/wscript`
+
+#### List of files added:
 * `src/traffic-control/model/dual-q-coupled-curvy-red-queue-disc.cc`
 * `src/traffic-control/model/dual-q-coupled-curvy-red-queue-disc.h`
 * `src/traffic-control/doc/dual-q-coupled-curvy-red.rst`
