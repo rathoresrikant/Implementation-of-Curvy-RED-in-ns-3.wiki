@@ -41,7 +41,7 @@
 ## Week 9 (October 12 - 18, 2017)
 * Resolved issues raised by the TA.
 
-#### List of files added:
+#### List of files modified:
 * `src/traffic-control/wscript`
 * `examples/traffic-control/wscript`
 
